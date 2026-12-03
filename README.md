@@ -114,11 +114,11 @@ Copy-Item .env.example .env
 npm.cmd run dev
 ```
 
-Mở `http://127.0.0.1:5173`. Khi khởi động, app tải danh mục trạng thái từ `/api/v1/meta/choices/`; nếu backend chưa chạy sẽ hiện thanh báo lỗi kèm nút "Thử lại".
+Mở `http://127.0.0.1:5174`. Khi khởi động, app tải danh mục trạng thái từ `/api/v1/meta/choices/`; nếu backend chưa chạy sẽ hiện thanh báo lỗi kèm nút "Thử lại".
 
 Vite chuyển tiếp đường dẫn `/api` đến địa chỉ trong `VITE_PROXY_TARGET` (`frontend/.env`, mặc định `http://127.0.0.1:8000`) khi chạy `npm run dev`, **giữ nguyên header `Host`** (`changeOrigin: false`) để kiểm tra CSRF của Django không chặn đăng nhập. Production cần reverse proxy riêng, cũng phải giữ `Host` (nginx: `proxy_set_header Host $host`).
 
-Mở ứng dụng bằng đúng địa chỉ `http://127.0.0.1:5173` (Vite chỉ lắng nghe trên 127.0.0.1).
+Mở ứng dụng bằng đúng địa chỉ `http://127.0.0.1:5174` (Vite chỉ lắng nghe trên 127.0.0.1).
 
 ```powershell
 npm.cmd run test    # Vitest (jsdom), không cần backend

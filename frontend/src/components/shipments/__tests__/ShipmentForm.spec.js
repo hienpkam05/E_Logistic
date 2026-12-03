@@ -25,7 +25,9 @@ beforeEach(() => {
 const render = (props = {}) => mount(ShipmentForm, { props: { wards: WARDS, ...props }, global: { plugins: [pinia] } })
 const input = (wrapper, label) => {
   const field = wrapper.findAll('.field').find((f) => f.find('label').text().startsWith(label))
-  // WardSelect có ô lọc (input) trước ô chọn — lấy select nếu có.
+  // WardSelect là nút thả xuống; giá trị (mã phường) nằm ở thuộc tính value của nút.
+  const ward = field.find('.ward-select__trigger')
+  if (ward.exists()) return ward
   return field.find('select').exists() ? field.find('select') : field.find('input, textarea')
 }
 

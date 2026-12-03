@@ -2,7 +2,7 @@
 // Icon dùng chung (bộ Lucide). Cấu hình (vd menu trong router/roles.js) chỉ ghi TÊN icon dạng chuỗi.
 // Thêm icon: import từ lucide-vue-next rồi khai báo vào ICONS.
 import {
-  ArrowLeft, Ban, Bell, Box, ChevronLeft, ChevronRight, CircleAlert, CircleCheck, ClipboardList, Clock, Eye,
+  ArrowLeft, Ban, Bell, Box, ChevronDown, ChevronLeft, ChevronRight, CircleAlert, CircleCheck, ClipboardList, Clock, Eye,
   House, Inbox, Info, KeyRound, LayoutDashboard, Lock, LockOpen, LogOut, MapPin, Menu, Package, PackagePlus,
   PanelLeftClose, PanelLeftOpen, Pencil, Phone, Plus, RotateCw, Search, Send, ShieldCheck, SlidersHorizontal,
   Truck, Undo2, User, UserPlus, Users, Wallet, Warehouse, X,
@@ -10,7 +10,7 @@ import {
 import { computed } from 'vue'
 
 const ICONS = {
-  'arrow-left': ArrowLeft, ban: Ban, bell: Bell, box: Box, 'chevron-left': ChevronLeft, 'chevron-right': ChevronRight,
+  'arrow-left': ArrowLeft, ban: Ban, bell: Bell, box: Box, 'chevron-down': ChevronDown, 'chevron-left': ChevronLeft, 'chevron-right': ChevronRight,
   alert: CircleAlert, check: CircleCheck, clipboard: ClipboardList, clock: Clock, eye: Eye, home: House,
   inbox: Inbox, info: Info, key: KeyRound, dashboard: LayoutDashboard, lock: Lock, unlock: LockOpen,
   logout: LogOut, 'map-pin': MapPin, menu: Menu, package: Package, 'package-plus': PackagePlus,

@@ -8,11 +8,11 @@ export default defineConfig(({ mode }) => {
     plugins: [vue()],
     server: {
       host: '127.0.0.1',
-      port: 5173,
+      port: 5174,
       strictPort: true,
       proxy: {
         // Đích proxy đọc từ VITE_PROXY_TARGET (frontend/.env); mặc định Django local.
-        // changeOrigin: false — GIỮ Host gốc (127.0.0.1:5173). Dạng rút gọn '/api': 'http://...' của Vite tự bật
+        // changeOrigin: false — GIỮ Host gốc (127.0.0.1:5174). Dạng rút gọn '/api': 'http://...' của Vite tự bật
         // changeOrigin: true → Django thấy Host 127.0.0.1:8000 khác Origin trình duyệt → CSRF từ chối đăng nhập (403).
         '/api': {
           target: env.VITE_PROXY_TARGET || 'http://127.0.0.1:8000',
